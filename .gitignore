@@ -19,16 +19,15 @@ client_secret.json
 Thumbs.db
 test_report.md
 
-# Unreal Engine
-Dies/D_I_E_S/Binaries/
-Dies/D_I_E_S/Intermediate/
-Dies/D_I_E_S/Saved/
-Dies/D_I_E_S/.vs/
-Dies/D_I_E_S/DerivedDataCache/
-*.ipch
-*.obj
-*.pdb
-*.dll
-*.exe
-*.uasset
-*.umap
+# Unrelated Projects
+Dies/
+DIES_Memory/
+.claude/
+claude-skills
+gmail_agent_part*.md
+proof/
+memory/
+*.html
+test_*.txt
+verify_*.py
+gmail_automation.py

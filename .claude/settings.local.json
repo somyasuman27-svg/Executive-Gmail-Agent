@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python -c \"from ai.gemini_handler import GeminiHandler; print\\('Import successful!'\\)\")"
-    ]
-  }
-}
