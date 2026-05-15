@@ -1,0 +1,19 @@
+{
+  "contacts": {
+    "Test User Mem": "somayasuman3@gmail.com",
+    "Test User": "somayasuman3@gmail.com",
+    "Test Friend": "somayasuman3@gmail.com",
+    "Test Person": "somayasuman3@gmail.com",
+    "Suman": "somyasuman3@gmail.com",
+    "somay": "somyasuman3@gmail.com"
+  },
+  "templates": {},
+  "recurring": {},
+  "my_profile": {
+    "email": "somayasuman3@gmail.com",
+    "name": "suman"
+  },
+  "recurring_tasks": [],
+  "preferences": {},
+  "notes": []
+}

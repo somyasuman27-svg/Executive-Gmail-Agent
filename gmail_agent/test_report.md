@@ -1,0 +1,47 @@
+# Ollama Integration Test Report
+
+- Connection Test 1: Passed (0.44s)
+- Connection Test 2: Passed (0.27s)
+- Connection Test 3: Passed (0.27s)
+- Brain Test 'show my unread emails' (Run 1): Passed -> READ
+- Brain Test 'show my unread emails' (Run 2): Passed -> READ
+- Brain Test 'show my unread emails' (Run 3): Passed -> READ
+- Brain Test 'send email to boss about meeting' (Run 1): Passed -> SEND
+- Brain Test 'send email to boss about meeting' (Run 2): Passed -> SEND
+- Brain Test 'send email to boss about meeting' (Run 3): Passed -> SEND
+- Brain Test 'delete all spam emails' (Run 1): Passed -> DELETE
+- Brain Test 'delete all spam emails' (Run 2): Passed -> DELETE
+- Brain Test 'delete all spam emails' (Run 3): Passed -> DELETE
+- Brain Test 'create label called URGENT' (Run 1): Passed -> LABEL
+- Brain Test 'create label called URGENT' (Run 2): Passed -> LABEL
+- Brain Test 'create label called URGENT' (Run 3): Passed -> LABEL
+- Brain Test 'search emails from john@company.com' (Run 1): Passed -> SEARCH
+- Brain Test 'search emails from john@company.com' (Run 2): Passed -> SEARCH
+- Brain Test 'search emails from john@company.com' (Run 3): Passed -> SEARCH
+- Brain Test 'remember that boss email is boss@company.com' (Run 1): Passed -> MEMORY
+- Brain Test 'remember that boss email is boss@company.com' (Run 2): Passed -> MEMORY
+- Brain Test 'remember that boss email is boss@company.com' (Run 3): Passed -> MEMORY
+- Brain Test 'summarize my inbox' (Run 1): Passed -> SUMMARIZE
+- Brain Test 'summarize my inbox' (Run 2): Passed -> SUMMARIZE
+- Brain Test 'summarize my inbox' (Run 3): Passed -> SUMMARIZE
+- Email Test 'Write a formal email asking for vacation next week' (Run 1): Passed
+- Email Test 'Write a formal email asking for vacation next week' (Run 2): Passed
+- Email Test 'Write a formal email asking for vacation next week' (Run 3): Passed
+- Email Test 'Write a casual email to John saying hi' (Run 1): Passed
+- Email Test 'Write a casual email to John saying hi' (Run 2): Passed
+- Email Test 'Write a casual email to John saying hi' (Run 3): Passed
+- Email Test 'Write a short email confirming receipt' (Run 1): Passed
+- Email Test 'Write a short email confirming receipt' (Run 2): Passed
+- Email Test 'Write a short email confirming receipt' (Run 3): Passed
+- Stress Test (Run 1): Passed
+- Stress Test (Run 2): Passed
+- Stress Test (Run 3): Passed
+- Stress Test (Run 4): Passed
+- Stress Test (Run 5): Passed
+- Stress Test (Run 6): Passed
+- Stress Test (Run 7): Passed
+- Stress Test (Run 8): Passed
+- Stress Test (Run 9): Passed
+- Stress Test (Run 10): Passed
+
+Final Status: All phases fully passed.

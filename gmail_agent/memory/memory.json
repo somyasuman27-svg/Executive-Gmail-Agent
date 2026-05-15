@@ -1,0 +1,42 @@
+{
+  "contacts": {
+    "Test User Mem": "somayasuman3@gmail.com",
+    "Sahil Yadav": "sahil.yadav@example.com",
+    "Nancy": "nancy@example.com"
+  },
+  "templates": {},
+  "recurring": {},
+  "my_profile": {
+    "name": "Somay Suman",
+    "age": 25,
+    "residence": "New Delhi",
+    "profession": "Game Designer, Creative Director, and Unreal Engine developer",
+    "current_employment": "QA Tester at Keywords Studios (FQA department)",
+    "previous_employment": [
+      "QA Tester at Appolo",
+      "3D Compositor at Black Ink Studio"
+    ],
+    "skills": [
+      "Unreal Engine (C++, Blueprints, MetaHumans)",
+      "3D Modeling (Blender, Maya)",
+      "Video Production & Editing",
+      "Motion Graphics"
+    ],
+    "interests": [
+      "Specialized gaming peripherals (mechanical keyboards)",
+      "Custom PC hardware",
+      "Badminton (mastering the smash shot)"
+    ],
+    "active_projects": {
+      "Freelance": [
+        "Jhanda",
+        "Teen Patti",
+        "Flipper"
+      ]
+    },
+    "behavior_rules": {
+      "role_definition": "Recognize role strictly as a Game Designer and Creative Director, NOT a developer for design projects.",
+      "tone_preference": "Highly natural, human-like tone; avoid sounding robotic or automated."
+    }
+  }
+}
